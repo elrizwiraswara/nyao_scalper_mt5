@@ -1,6 +1,15 @@
 # Nyao Scalper v54.0
 
-![Nyao Scalper MT5: a gold trade on a 7.4 trend score, the stop climbing behind the price at each $20 checkpoint until the exit](assets/cover.png)
+> 🚀 Trading on MetaTrader 5, by hand or with an EA? [Nyao Journal](https://elriztechnology.com/nyao-journal/) is a trading journal that fills itself in and shows what your trades really make, after every cost. It has analytics, a full report, a calendar, and notes for every trade. It isn't out yet: join the waiting list to get one email when it is.
+
+<p>
+  <a href="https://elriztechnology.com/nyao-journal/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/nyao-journal-banner-dark.webp">
+      <img src="assets/nyao-journal-banner-light.webp" alt="Nyao Journal, a trading journal for MetaTrader 5 that shows what your trades really make, by hand or by bot. It fills itself in, and has analytics, a full report, a calendar, and notes, tags and pictures for every trade. $29 once, for Windows. Join the waiting list. Shown with a made-up account.">
+    </picture>
+  </a>
+</p>
 
 **Indicator-Based Signal Strength EA for MetaTrader 5**
 
@@ -11,6 +20,8 @@ Nyao Scalper is an automated trading EA designed for scalping on lower timeframe
 It includes position management, adaptive trailing stops, and lot sizing based on equity performance and signal quality.
 
 The repository also contains **Nyao Straddle** (`nyao_straddle.mq5`), a separate and more experimental EA that trades gold only in extreme markets and can run next to Nyao Scalper on the same account. See [Nyao Straddle](#nyao-straddle-companion-ea).
+
+![Nyao Scalper MT5: a gold trade on a 7.4 trend score, the stop climbing behind the price at each $20 checkpoint until the exit](assets/cover.png)
 
 ## Key Features
 
