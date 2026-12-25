@@ -1,12 +1,12 @@
 # Nyao Scalper v54.0
 
-> 🚀 Trading on MetaTrader 5, by hand or with an EA? [Nyao Journal](https://elriztechnology.com/nyao-journal/) is a trading journal that fills itself in and shows what your trades really make, after every cost. It has analytics, a full report, a calendar, and notes for every trade. It isn't out yet: join the waiting list to get one email when it is.
+> 🚀 Trading on MetaTrader 5, by hand or with an EA? [Nyao Journal](https://elriztechnology.com/nyao-journal/) is a trading journal that fills itself in and shows what your trades really make, after every cost. It has analytics, a full report, a calendar, and notes for every trade. It costs $29 once, for Windows, and is refunded within 14 days for any reason.
 
 <p>
   <a href="https://elriztechnology.com/nyao-journal/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/nyao-journal-banner-dark.webp">
-      <img src="assets/nyao-journal-banner-light.webp" alt="Nyao Journal, a trading journal for MetaTrader 5 that shows what your trades really make, by hand or by bot. It fills itself in, and has analytics, a full report, a calendar, and notes, tags and pictures for every trade. $29 once, for Windows. Join the waiting list. Shown with a made-up account.">
+      <img src="assets/nyao-journal-banner-light.webp" alt="Nyao Journal, a trading journal for MetaTrader 5 that shows what your trades really make, by hand or by bot. It fills itself in, and has analytics, a full report, a calendar, and notes, tags and pictures for every trade. $29 once, for Windows. Get Nyao Journal. Shown with a made-up account.">
     </picture>
   </a>
 </p>
