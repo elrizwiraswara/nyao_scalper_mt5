@@ -547,6 +547,7 @@ Results in the Strategy Tester only mean something if the test mirrors live cond
 4.  **Validate out-of-sample.** With this many tunable inputs, in-sample optimization overfits easily. Tune on one period, then confirm on a separate untouched period (or use walk-forward) before trusting a profile.
 5.  **Sanity-check guards** via the journal (`EnableLogging = true`): confirm entries fire only on bar close, that trades are skipped when spread is wide or ATR has collapsed, that no entries or hedge starts happen in the `MinutesBeforeClose` window, and that the **Basket Stop** / **Total Loss Hard Stop** close positions once floating loss crosses their limits.
 6.  **Judge expectancy, not win rate.** Tight trailing locks in small wins while the hard stop is much wider, so a high win rate is built into the design and says little on its own. Look at average win vs. average loss, expectancy per trade and profit factor (shown on the dashboard and in reports), plus the worst drawdown.
+7.  **Don't trust one good month after a change.** With the default profile, May 2026 made $56 and June $688, and nobody had touched a setting. [How to tell a better setting from luck](https://elriztechnology.com/blog/did-new-ea-settings-work/) shows a simple test, in Excel too.
 
 > Capture your own report with the tool below (real ticks + your broker's costs, out-of-sample) before running the EA on a funded account.
 
